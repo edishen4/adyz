@@ -71,7 +71,6 @@ export default function AuthScreen({ onLogin, onRegister }) {
 
         <div className="auth-demo">
           <ShieldCheck size={16} />
-          <span>Демо: подопечный <b>client@adyz.app</b> / <b>adyz2026</b>, тренер <b>coach@adyz.app</b> / <b>adyz2026</b></span>
         </div>
       </div>
     </div>
