@@ -17,7 +17,9 @@ class Settings(BaseSettings):
 settings = Settings()
 
 # Render/SQLite compatibility: Render gives `postgres://...`, SQLAlchemy needs the driver.
-if settings.DATABASE_URL.startswith("postgres://"):
+if settings.DATABASE_URL.startswith(("postgres://", "postgresql://")):
     settings.DATABASE_URL = settings.DATABASE_URL.replace(
         "postgres://", "postgresql+psycopg2://", 1
+    ).replace(
+        "postgresql://", "postgresql+psycopg2://", 1
     )
