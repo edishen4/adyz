@@ -34,10 +34,6 @@ services:
     envVars:
       - key: VITE_API_URL
         sync: false
-    routes:
-      - type: fallback
-        destination: /index.html
-        status: 200
 
 databases:
   - name: adyz-db
