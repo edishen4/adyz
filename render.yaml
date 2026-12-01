@@ -1,0 +1,46 @@
+services:
+  # FastAPI backend
+  - type: web
+    name: adyz-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: adyz-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ACCESS_TOKEN_EXPIRE_MINUTES
+        value: "10080"
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: SEED_TRAINER_PASSWORD
+        value: "change-me-trainer-password"
+      - key: SEED_CLIENT_PASSWORD
+        value: "change-me-client-password"
+    healthCheckPath: /health
+
+  # React static site
+  - type: web
+    name: adyz-web
+    runtime: static
+    plan: free
+    buildCommand: "npm install && npm run build"
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_API_URL
+        sync: false
+    routes:
+      - type: fallback
+        destination: /index.html
+        status: 200
+
+databases:
+  - name: adyz-db
+    databaseName: adyz
+    user: adyz
+    plan: free

@@ -1,0 +1,50 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-adyz}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-adyz}
+      POSTGRES_DB: ${POSTGRES_DB:-adyz}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-adyz}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: ./backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-adyz}:${POSTGRES_PASSWORD:-adyz}@db:5432/${POSTGRES_DB:-adyz}
+      SECRET_KEY: ${SECRET_KEY:-change-me-in-production-adyz-2026}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES:-10080}
+      CORS_ORIGINS: ${CORS_ORIGINS:-*}
+      SEED_TRAINER_PASSWORD: ${SEED_TRAINER_PASSWORD:-adyz2026}
+      SEED_CLIENT_PASSWORD: ${SEED_CLIENT_PASSWORD:-adyz2026}
+    depends_on:
+      db:
+        condition: service_healthy
+    expose:
+      - "8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  web:
+    build:
+      context: .
+    restart: unless-stopped
+    ports:
+      - "${WEB_PORT:-80}:80"
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  pgdata:

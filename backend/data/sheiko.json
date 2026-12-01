@@ -1,0 +1,3989 @@
+{
+  "name": "План Шейко",
+  "maxes": {
+    "squat": 110.0,
+    "bench": 70.0,
+    "deadlift": 125.0
+  },
+  "programs": [
+    {
+      "id": "sheiko-plan",
+      "title": "План Шейко",
+      "source": "План Шейко",
+      "days": [
+        {
+          "period": 1,
+          "week": 1,
+          "name": "День 1",
+          "exercises": [
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "5",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "6",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "6",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "6",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Good morning (standing)",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 1
+        },
+        {
+          "period": 1,
+          "week": 1,
+          "name": "День 2",
+          "exercises": [
+            {
+              "name": "Deadlift",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Incline Bench press (30 degrees)",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Deadlift from boxes",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Leg extension",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 2
+        },
+        {
+          "period": 1,
+          "week": 1,
+          "name": "День 3",
+          "exercises": [
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "7",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.55,
+                  "reps": "6",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "6",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.55,
+                  "reps": "8",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.5,
+                  "reps": "10",
+                  "sets": "1",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "French press",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Lat muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Good morning (sitting)",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 3
+        },
+        {
+          "period": 1,
+          "week": 2,
+          "name": "День 4",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.55,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Push up (legs are on the bench, 10-20 kg on the back)",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Good morning (standing)",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 4
+        },
+        {
+          "period": 1,
+          "week": 2,
+          "name": "День 5",
+          "exercises": [
+            {
+              "name": "Deadlift up to knees (pause = 1 sec)",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.55,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Deadlift",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Leg press",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 5
+        },
+        {
+          "period": 1,
+          "week": 2,
+          "name": "День 6",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "2",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "6",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "1",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.55,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Lat muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Triceps",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Good morning (sitting)",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 6
+        },
+        {
+          "period": 1,
+          "week": 3,
+          "name": "День 7",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "5",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Push up (legs are on the bench, 10-20 kg on the back)",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 7
+        },
+        {
+          "period": 1,
+          "week": 3,
+          "name": "День 8",
+          "exercises": [
+            {
+              "name": "Deficit deadlift",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "1",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Deadlift from boxes",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.9,
+                  "reps": "1",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Delts",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 8
+        },
+        {
+          "period": 1,
+          "week": 3,
+          "name": "День 9",
+          "exercises": [
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "6",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "6",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "6",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Hyperextension",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 9
+        },
+        {
+          "period": 1,
+          "week": 4,
+          "name": "День 10",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.55,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Lat muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Dip",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "4",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Good morning (standing)",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 10
+        },
+        {
+          "period": 1,
+          "week": 4,
+          "name": "День 11",
+          "exercises": [
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "2",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Deadlift",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "2",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.55,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "4",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Leg extension",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 11
+        },
+        {
+          "period": 1,
+          "week": 4,
+          "name": "День 12",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "6",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "6",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "6",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "French press",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Hyperextension",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 12
+        },
+        {
+          "period": 2,
+          "week": 1,
+          "name": "День 13",
+          "exercises": [
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "5",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "2,4,6,7,5,3",
+                  "sets": "1 each (6)",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.55,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Good morning (standing)",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 13
+        },
+        {
+          "period": 2,
+          "week": 1,
+          "name": "День 14",
+          "exercises": [
+            {
+              "name": "Deadlift up to knees",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "1",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Deadlift from boxes",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.9,
+                  "reps": "1",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Lat muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 14
+        },
+        {
+          "period": 2,
+          "week": 1,
+          "name": "День 15",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.55,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Dip",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "French press",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Hyperextension",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 15
+        },
+        {
+          "period": 2,
+          "week": 2,
+          "name": "День 16",
+          "exercises": [
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.55,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Good morning (standing)",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 16
+        },
+        {
+          "period": 2,
+          "week": 2,
+          "name": "День 17",
+          "exercises": [
+            {
+              "name": "Deficit deadlift",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "2",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "4",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Deadlift",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.55,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "2",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Delts",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Lat muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 17
+        },
+        {
+          "period": 2,
+          "week": 2,
+          "name": "День 18",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "2",
+                  "sets": "3",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Triceps",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Leg press",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 18
+        },
+        {
+          "period": 2,
+          "week": 3,
+          "name": "День 19",
+          "exercises": [
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3,7,4,6,2",
+                  "sets": "1 each (5)",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.55,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "4",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Hyperextension",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 19
+        },
+        {
+          "period": 2,
+          "week": 3,
+          "name": "День 20",
+          "exercises": [
+            {
+              "name": "Deadlift up to knees",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.9,
+                  "reps": "1",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Deadlift from boxes",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.9,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.95,
+                  "reps": "1",
+                  "sets": "2",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "French press",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 20
+        },
+        {
+          "period": 2,
+          "week": 3,
+          "name": "День 21",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Delts",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Good morning (sitting)",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "4",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 21
+        },
+        {
+          "period": 2,
+          "week": 4,
+          "name": "День 22",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Hyperextension",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 22
+        },
+        {
+          "period": 2,
+          "week": 4,
+          "name": "День 23",
+          "exercises": [
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "1",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.9,
+                  "reps": "1",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Deadlift",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "1",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.9,
+                  "reps": "1",
+                  "sets": "2",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Triceps",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Leg press",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 23
+        },
+        {
+          "period": 2,
+          "week": 4,
+          "name": "День 24",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "5",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.55,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "4",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "3",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Delts",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Good morning (sitting)",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "4",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 24
+        },
+        {
+          "period": 3,
+          "week": 1,
+          "name": "День 25",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "2",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "regular",
+          "badge": null,
+          "index": 25
+        },
+        {
+          "period": 3,
+          "week": 1,
+          "name": "День 26",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.9,
+                  "reps": "1",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.95,
+                  "reps": "1",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 1.05,
+                  "reps": "1",
+                  "sets": "1-2",
+                  "test": true
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "2",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.9,
+                  "reps": "1",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 1.05,
+                  "reps": "1",
+                  "sets": "1-2",
+                  "test": true
+                }
+              ]
+            }
+          ],
+          "type": "test",
+          "badge": "ПРОХОДКА",
+          "index": 26
+        },
+        {
+          "period": 3,
+          "week": 1,
+          "name": "День 27",
+          "exercises": [
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Deadlift",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "2",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "1",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.9,
+                  "reps": "1",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 1.05,
+                  "reps": "1",
+                  "sets": "1-2",
+                  "test": true
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Good morning (standing)",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "test",
+          "badge": "ПРОХОДКА",
+          "index": 27
+        },
+        {
+          "period": 3,
+          "week": 2,
+          "name": "День 28",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.55,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.65,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "2",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Goodmorning",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "4",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "deload",
+          "badge": "РАЗГРУЗКА",
+          "index": 28
+        },
+        {
+          "period": 3,
+          "week": 2,
+          "name": "День 29",
+          "exercises": [
+            {
+              "name": "Deadlift up to knees",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "1",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "1",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Deadlift",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "1",
+                  "sets": "3",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "deload",
+          "badge": "РАЗГРУЗКА",
+          "index": 29
+        },
+        {
+          "period": 3,
+          "week": 2,
+          "name": "День 30",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "3",
+                  "sets": "6",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "1",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Hyperextension",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "deload",
+          "badge": "РАЗГРУЗКА",
+          "index": 30
+        },
+        {
+          "period": 3,
+          "week": 3,
+          "name": "День 31",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.85,
+                  "reps": "1",
+                  "sets": "2",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Chest muscles",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "deload",
+          "badge": "РАЗГРУЗКА",
+          "index": 31
+        },
+        {
+          "period": 3,
+          "week": 3,
+          "name": "День 32",
+          "exercises": [
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.8,
+                  "reps": "2",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Deadlift",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "2",
+                  "sets": "5",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Good morning (standing, light weight)",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "4",
+                  "sets": "4",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "deload",
+          "badge": "РАЗГРУЗКА",
+          "index": 32
+        },
+        {
+          "period": 3,
+          "week": 3,
+          "name": "День 33",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "2",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "1",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "2",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "2",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "deload",
+          "badge": "РАЗГРУЗКА",
+          "index": 33
+        },
+        {
+          "period": 3,
+          "week": 4,
+          "name": "День 34",
+          "exercises": [
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.75,
+                  "reps": "1",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Deadlift",
+              "max_key": "deadlift",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "2",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Abs",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8",
+                  "sets": "2",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "deload",
+          "badge": "РАЗГРУЗКА",
+          "index": 34
+        },
+        {
+          "period": 3,
+          "week": 4,
+          "name": "День 35",
+          "exercises": [
+            {
+              "name": "Squat",
+              "max_key": "squat",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "2",
+                  "sets": "2",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "1",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            },
+            {
+              "name": "Bench press",
+              "max_key": "bench",
+              "sets": [
+                {
+                  "percent": 0.5,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.6,
+                  "reps": "3",
+                  "sets": "1",
+                  "test": false
+                },
+                {
+                  "percent": 0.7,
+                  "reps": "2",
+                  "sets": "3",
+                  "test": false
+                }
+              ]
+            }
+          ],
+          "type": "deload",
+          "badge": "РАЗГРУЗКА",
+          "index": 35
+        },
+        {
+          "period": 3,
+          "week": 4,
+          "name": "День 36",
+          "exercises": [
+            {
+              "name": "Competition",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": 1.05,
+                  "reps": "1",
+                  "sets": "1",
+                  "test": true
+                }
+              ]
+            }
+          ],
+          "type": "test",
+          "badge": "ПРОХОДКА",
+          "index": 36
+        }
+      ]
+    }
+  ]
+}

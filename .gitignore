@@ -1,0 +1,22 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env
+.env.production
+*.log
+*.pyc
+__pycache__/
+.pytest_cache/
+backend/adyz.db
+backend/test_adyz.db
+backend/.env
+
+# Native iOS app files — not part of the web deployment
+ios/
+assets/
+capacitor.config.json
+
+# Local helper scripts and local-run launcher
+scripts/
+start-local.bat

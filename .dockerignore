@@ -1,0 +1,12 @@
+node_modules
+dist
+ios
+android
+.git
+.gitignore
+*.db
+*.log
+.env
+backend/.env
+backend/tests
+!backend/data/sheiko.json
