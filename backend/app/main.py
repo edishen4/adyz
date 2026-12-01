@@ -45,8 +45,15 @@ def seed() -> None:
     try:
         Base.metadata.create_all(bind=engine)
 
-        # Простые миграции для SQLite (CREATE TABLE не добавляет новые колонки).
-        columns = {row[1] for row in db.execute(text("PRAGMA table_info(users)"))}
+        # Простые миграции: CREATE TABLE не добавляет новые колонки в существующую таблицу.
+        if settings.DATABASE_URL.startswith("sqlite"):
+            columns = {row[1] for row in db.execute(text("PRAGMA table_info(users)"))}
+        else:
+            columns = {
+                row[0] for row in db.execute(
+                    text("SELECT column_name FROM information_schema.columns WHERE table_name = 'users'")
+                )
+            }
         for name, ddl in [
             ("goal", "ALTER TABLE users ADD COLUMN goal VARCHAR(24) DEFAULT 'cut' NOT NULL"),
             ("workouts_per_week", "ALTER TABLE users ADD COLUMN workouts_per_week INTEGER DEFAULT 3 NOT NULL"),
