@@ -135,10 +135,17 @@ export default function PlansScreen() {
 
   const saveMaxes = async () => {
     if (!selected) return
+    const values = {
+      squat: Number(maxes.squat), bench: Number(maxes.bench), deadlift: Number(maxes.deadlift),
+    }
+    const missing = Object.entries(values).filter(([, value]) => !Number.isFinite(value) || value < 20 || value > 400)
+    if (missing.length) {
+      setError('Укажите разовые максимумы для приседа, жима и тяги — от 20 до 400 кг.')
+      return
+    }
     try {
-      await api.saveMaxes(selected.id, {
-        squat: Number(maxes.squat), bench: Number(maxes.bench), deadlift: Number(maxes.deadlift),
-      })
+      await api.saveMaxes(selected.id, values)
+      setError('')
       setNotice('Разовые максимумы сохранены')
       await openPlan(selected.id)
     } catch (err) { setError(err.message) }
@@ -295,12 +302,13 @@ export default function PlansScreen() {
         <>
           {isTrainer && <button type="button" className="back-link" onClick={() => setSelected(null)}>← К списку программ</button>}
           <Card className="maxes-card">
-            <h3>Разовые максимумы</h3>
+            <h3>Разовые максимумы (1ПМ)</h3>
+            <p className="maxes-card__hint">Вес за 1 повторение в каждом движении — от 20 до 400 кг. От этих цифр считаются рабочие веса в программе.</p>
             <div className="exercise-editor__grid">
               {['squat', 'bench', 'deadlift'].map((key) => (
                 <label key={key} className="field">
-                  <span className="field__label">{key === 'squat' ? 'Присед' : key === 'bench' ? 'Жим' : 'Тяга'}</span>
-                  <input className="input" type="number" min="20" value={maxes[key] ?? ''} onChange={(e) => setMaxes({ ...maxes, [key]: e.target.value })} />
+                  <span className="field__label">{key === 'squat' ? 'Присед' : key === 'bench' ? 'Жим лёжа' : 'Становая тяга'}</span>
+                  <input className="input" type="number" min="20" max="400" placeholder="например 100" value={maxes[key] ?? ''} onChange={(e) => setMaxes({ ...maxes, [key]: e.target.value })} />
                 </label>
               ))}
             </div>

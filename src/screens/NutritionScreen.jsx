@@ -30,6 +30,7 @@ export default function NutritionScreen() {
   const [weightTrend, setWeightTrend] = useState('stalled')
   const [savedStamp, setSavedStamp] = useState(0)
   const [saveNotice, setSaveNotice] = useState('')
+  const [showMacros, setShowMacros] = useState(false)
 
   useEffect(() => {
     localDb.getWeightLogs().then((logs) => {
@@ -221,19 +222,30 @@ export default function NutritionScreen() {
             </>
           )}
 
-          <section>
-            <SectionHeader title="Что такое БЖУ" subtitle="Основные макронутриенты" />
-            <div className="macro-list">
-              {MACROS.map((macro) => (
-                <Card key={macro.id} className={`macro-card macro-card--${macro.accent}`}>
-                  <div className="macro-card__head">
-                    <span className="macro-card__dot" />
-                    <div><h3>{macro.name}</h3><span className="macro-card__role">{macro.role}</span></div>
-                  </div>
-                  <p className="macro-card__text">{macro.description}</p>
-                </Card>
-              ))}
-            </div>
+          <section className="macro-section">
+            <button
+              type="button"
+              className="macro-toggle"
+              title="Белки — восстановление и рост мышц. Жиры — гормоны и энергия. Углеводы — топливо для тренировок."
+              onClick={() => setShowMacros((value) => !value)}
+              aria-expanded={showMacros}
+            >
+              <span><Sparkles size={16} /> Что такое БЖУ?</span>
+              <small>{showMacros ? 'Свернуть' : 'Нажмите или наведите для подсказки'}</small>
+            </button>
+            {showMacros && (
+              <div className="macro-list animate-in">
+                {MACROS.map((macro) => (
+                  <Card key={macro.id} className={`macro-card macro-card--${macro.accent}`}>
+                    <div className="macro-card__head">
+                      <span className="macro-card__dot" />
+                      <div><h3>{macro.name}</h3><span className="macro-card__role">{macro.role}</span></div>
+                    </div>
+                    <p className="macro-card__text">{macro.description}</p>
+                  </Card>
+                ))}
+              </div>
+            )}
           </section>
         </div>
       )}

@@ -4,7 +4,7 @@ from sqlalchemy.orm import Session
 
 from ..builder_catalog import EXERCISES, MUSCLES
 from ..database import get_db
-from ..deps import error, require_active_subscription, require_roles
+from ..deps import error, require_active_subscription, require_roles, require_section
 from ..models import Program, ProgramDay, ProgramExercise, Role, Subscription, User, WeightLog, WorkoutLog, utcnow
 from ..schemas import EditAccessIn, ExerciseCatalogOut, ProgramIn, ProgramOut, WeightLogIn, WorkoutLogIn
 from ..volume import analyze, validate_program
@@ -95,13 +95,13 @@ def muscles(user=Depends(require_active_subscription)):
 
 
 @router.get("/builder/analysis")
-def preview_analysis(data: ProgramIn, user=Depends(require_active_subscription)):
+def preview_analysis(data: ProgramIn, user=Depends(require_section("builder"))):
     check_limits(data, data.client_id or user.id)
     return {"volume": None, "issues": analyze(program_dict(data, data.client_id or user.id))}
 
 
 @router.get("/programs", response_model=list[ProgramOut])
-def list_programs(user: User = Depends(require_active_subscription), db: Session = Depends(get_db)):
+def list_programs(user: User = Depends(require_section("builder")), db: Session = Depends(get_db)):
     query = select(Program)
     if user.role == Role.client:
         query = query.where(Program.client_id == user.id)
@@ -116,7 +116,7 @@ def list_programs(user: User = Depends(require_active_subscription), db: Session
 @router.post("/programs", response_model=ProgramOut, status_code=status.HTTP_201_CREATED)
 def create_program(
     data: ProgramIn,
-    user: User = Depends(require_active_subscription),
+    user: User = Depends(require_section("builder")),
     db: Session = Depends(get_db),
 ):
     if user.role == Role.trainer:
@@ -152,7 +152,7 @@ def create_program(
 @router.get("/programs/{program_id}", response_model=ProgramOut)
 def read_program(
     program_id: int,
-    user: User = Depends(require_active_subscription),
+    user: User = Depends(require_section("builder")),
     db: Session = Depends(get_db),
 ):
     program = get_program(db, program_id)
@@ -165,7 +165,7 @@ def read_program(
 def update_program(
     program_id: int,
     data: ProgramIn,
-    user: User = Depends(require_active_subscription),
+    user: User = Depends(require_section("builder")),
     db: Session = Depends(get_db),
 ):
     program = get_program(db, program_id)
@@ -186,7 +186,7 @@ def update_program(
 @router.delete("/programs/{program_id}", status_code=status.HTTP_204_NO_CONTENT)
 def delete_program(
     program_id: int,
-    user: User = Depends(require_active_subscription),
+    user: User = Depends(require_section("builder")),
     db: Session = Depends(get_db),
 ):
     program = get_program(db, program_id)

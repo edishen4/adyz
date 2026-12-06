@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useState } from 'react'
-import { Check, FilePlus2, Plus, RotateCcw, ShieldCheck, Users } from 'lucide-react'
+import { Check, Plus, RotateCcw, ShieldCheck, Trash2, Users, Wrench } from 'lucide-react'
 import { api } from '../../services/apiClient'
 import { formatDate } from '../../lib/format'
 import Button from '../ui/Button'
 import Card from '../ui/Card'
+import Modal from '../ui/Modal'
 import SectionHeader from '../ui/SectionHeader'
 
 export default function TrainerPanel({ onNavigate }) {
@@ -14,6 +15,7 @@ export default function TrainerPanel({ onNavigate }) {
   const [form, setForm] = useState({ full_name: '', email: '', password: '', months: 1 })
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
+  const [deleteTarget, setDeleteTarget] = useState(null)
 
   const load = useCallback(async () => {
     setError('')
@@ -74,6 +76,24 @@ export default function TrainerPanel({ onNavigate }) {
     } catch (err) { setError(err.message) } finally { setBusy(false) }
   }
 
+  const toggleBuilderAccess = async (clientId) => {
+    setBusy(true)
+    try {
+      await api.setPermission(clientId, 'builder', !permissions[clientId]?.builder)
+      await load()
+    } catch (err) { setError(err.message) } finally { setBusy(false) }
+  }
+
+  const removeClient = async () => {
+    if (!deleteTarget) return
+    setBusy(true)
+    try {
+      await api.deleteClient(deleteTarget.id)
+      setDeleteTarget(null)
+      await load()
+    } catch (err) { setError(err.message) } finally { setBusy(false) }
+  }
+
   const revoke = async (clientId) => {
     setBusy(true)
     try {
@@ -130,6 +150,9 @@ export default function TrainerPanel({ onNavigate }) {
                   <Button size="sm" variant={clientPermissions.plans ? 'primary' : 'secondary'} onClick={() => togglePlansAccess(user.id)} disabled={busy}>
                     <ShieldCheck size={14} /> {clientPermissions.plans ? 'Планы открыты' : 'Открыть планы'}
                   </Button>
+                  <Button size="sm" variant={clientPermissions.builder ? 'primary' : 'secondary'} onClick={() => toggleBuilderAccess(user.id)} disabled={busy}>
+                    <Wrench size={14} /> {clientPermissions.builder ? 'Конструктор открыт' : 'Свой план'}
+                  </Button>
                   <Button size="sm" variant={user.can_edit_programs ? 'primary' : 'secondary'} onClick={() => toggleEditAccess({ user })} disabled={busy}>
                     <ShieldCheck size={14} /> {user.can_edit_programs ? 'Права есть' : 'Дать права'}
                   </Button>
@@ -157,6 +180,7 @@ export default function TrainerPanel({ onNavigate }) {
                   <Button size="sm" onClick={() => grant(user.id, 1)} disabled={busy}><Plus size={14} /> 1 мес</Button>
                   <Button size="sm" onClick={() => grant(user.id, 3)} disabled={busy}><Plus size={14} /> 3 мес</Button>
                   <Button size="sm" variant="ghost" onClick={() => revoke(user.id)} disabled={busy}><RotateCcw size={14} /> Забрать</Button>
+                  <Button size="sm" variant="danger" onClick={() => setDeleteTarget(user)} disabled={busy}><Trash2 size={14} /> Удалить</Button>
                 </div>
               </Card>
             )
@@ -191,6 +215,16 @@ export default function TrainerPanel({ onNavigate }) {
           <Button type="submit" className="full-width" disabled={busy}><Check size={17} /> Создать и открыть доступ</Button>
         </form>
       </Card>
+
+      <Modal open={Boolean(deleteTarget)} title="Удалить подопечного?" onClose={() => setDeleteTarget(null)}>
+        <p className="modal__text">
+          {deleteTarget?.full_name} ({deleteTarget?.email}) и все его данные — программы, история и вес — будут удалены. Это действие нельзя отменить.
+        </p>
+        <div className="modal__actions">
+          <Button variant="secondary" onClick={() => setDeleteTarget(null)}>Отмена</Button>
+          <Button variant="danger" onClick={removeClient} disabled={busy}><Trash2 size={16} /> Удалить</Button>
+        </div>
+      </Modal>
     </section>
   )
 }

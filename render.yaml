@@ -20,8 +20,6 @@ services:
         value: "*"
       - key: SEED_TRAINER_PASSWORD
         value: "!234ji9F#MPfsjifko3RGNJIS"
-      - key: SEED_CLIENT_PASSWORD
-        value: "change-me-client-password"
     healthCheckPath: /health
 
   # React static site

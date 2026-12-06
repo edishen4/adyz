@@ -420,6 +420,11 @@ ul, ol { padding-left: 20px; }
 .meal-hero > svg { color: var(--muted); }
 .calculator-wrap { margin-top: 12px; }
 
+.macro-section { display: flex; flex-direction: column; gap: 10px; }
+.macro-toggle { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; padding: 13px 14px; border: 1px dashed var(--line-light); border-radius: 13px; background: var(--surface); color: #fff; text-align: left; }
+.macro-toggle > span { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; }
+.macro-toggle svg { color: var(--accent); }
+.macro-toggle small { color: var(--muted); font-size: 10px; text-align: right; }
 .macro-list { display: flex; flex-direction: column; gap: 9px; }
 .macro-card { position: relative; overflow: hidden; padding: 14px; }
 .macro-card::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--macro-color, var(--accent)); }
@@ -806,6 +811,18 @@ ul, ol { padding-left: 20px; }
 .formula-row > span { color: var(--accent); font-size: 11px; font-weight: 850; }
 .formula-row p { color: #c9c9c9; font-size: 11px; line-height: 1.6; }
 
+/* ---------- Подсказка новичку ---------- */
+
+.guide-card { border-color: rgba(255,45,29,0.25); }
+.guide-card__head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.guide-card__head > span { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 750; }
+.guide-card__head svg { color: var(--accent); }
+.guide-card__steps { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
+.guide-card__steps button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px; border: 0; border-radius: 10px; background: var(--surface-2); color: #fff; text-align: left; }
+.guide-card__steps b { display: grid; place-items: center; width: 22px; height: 22px; flex: 0 0 auto; border-radius: 7px; background: var(--accent); font-size: 11px; }
+.guide-card__steps span { flex: 1; font-size: 11px; line-height: 1.4; }
+.guide-card__steps svg { color: var(--muted); flex: 0 0 auto; }
+
 /* ---------- Цитата на главной ---------- */
 
 .quote-card { position: relative; overflow: hidden; padding: 18px; border-color: rgba(255,45,29,0.25); }
@@ -1025,6 +1042,7 @@ ul, ol { padding-left: 20px; }
 .access-card__row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 10px; }
 .maxes-card { display: flex; flex-direction: column; gap: 12px; }
 .maxes-card h3 { font-size: 13px; font-weight: 750; }
+.maxes-card__hint { color: var(--muted); font-size: 10px; line-height: 1.5; }
 .current-day-card { padding: 18px; border-color: rgba(255,45,29,0.35); }
 .current-day-card h2 { margin-top: 10px; font-size: 23px; font-weight: 900; font-style: italic; letter-spacing: -0.04em; }
 .current-day-card p { margin-top: 4px; color: var(--muted); font-size: 11px; }

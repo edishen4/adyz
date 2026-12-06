@@ -4,7 +4,7 @@ from sqlalchemy.orm import Session
 
 from ..database import get_db
 from ..deps import error, get_active_subscription, get_current_user
-from ..models import PlanAssignment, Role, Subscription, User, UserPreference, WorkoutLog, utcnow
+from ..models import ClientPermission, PlanAssignment, Role, Subscription, User, UserPreference, WorkoutLog, utcnow
 from ..schemas import (
     AccessOut, AvatarIn, LoginIn, PreferencesOut, ProfileUpdateIn, RegisterIn,
     SubscriptionOut, TokenOut, UserOut,
@@ -78,6 +78,12 @@ def update_me(data: ProfileUpdateIn, user: User = Depends(get_current_user), db:
     db.commit()
     db.refresh(user)
     return user
+
+
+@router.get("/me/permissions")
+def my_permissions(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    rows = db.scalars(select(ClientPermission).where(ClientPermission.client_id == user.id)).all()
+    return {row.section: row.enabled for row in rows}
 
 
 @router.get("/me/subscription", response_model=SubscriptionOut)

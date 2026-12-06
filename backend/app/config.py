@@ -9,7 +9,6 @@ class Settings(BaseSettings):
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 60 * 24 * 7
     CORS_ORIGINS: str = "http://localhost:3000,http://localhost:5173,http://127.0.0.1:3000"
     SEED_TRAINER_PASSWORD: str = "adyz2026"
-    SEED_CLIENT_PASSWORD: str = "adyz2026"
 
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 

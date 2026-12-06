@@ -75,7 +75,8 @@ export async function syncNow() {
     }
 
     if (getToken()) {
-      const remote = await api.programs()
+      // Программы доступны только при праве «конструктор» — ошибку не считаем сбоем синхронизации.
+      const remote = await api.programs().catch(() => [])
       for (const program of remote) {
         await localDb.saveProgram(mapProgramFromApi(program))
       }

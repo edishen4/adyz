@@ -1,5 +1,5 @@
 import json
-from datetime import date, timedelta
+from datetime import date
 from pathlib import Path
 
 from contextlib import asynccontextmanager
@@ -10,7 +10,7 @@ from sqlalchemy import select, text
 
 from .config import settings
 from .database import Base, SessionLocal, engine
-from .models import ClientPermission, ImportedPlan, PlanAssignment, Role, Subscription, User, utcnow
+from .models import ImportedPlan, Role, User, utcnow
 from .routers import auth, builder, content, plans, trainer
 from .builder_catalog import EXERCISES
 from .models import ExerciseCatalog
@@ -100,33 +100,6 @@ def seed() -> None:
             db.add(coach)
             db.flush()
 
-        client = db.scalar(select(User).where(User.email == "client@adyz.app"))
-        if not client:
-            client = User(
-                email="client@adyz.app",
-                password_hash=hash_password(settings.SEED_CLIENT_PASSWORD),
-                full_name="Демо Подопечный",
-                role=Role.client,
-                gender="male",
-                birth_date=date(2000, 3, 15),
-                height_cm=178,
-                weight_kg=78,
-                activity="moderate",
-                can_edit_programs=True,
-            )
-            db.add(client)
-            db.flush()
-            db.add(
-                Subscription(
-                    client_id=client.id,
-                    trainer_id=coach.id,
-                    starts_at=utcnow(),
-                    ends_at=utcnow() + timedelta(days=30),
-                    months=1,
-                    note="Демо-подписка на 1 месяц",
-                )
-            )
-
         here = Path(__file__).resolve()
         templates = [
             here.parents[2] / "public" / "imports" / "sheiko.json",  # local run
@@ -160,17 +133,19 @@ def seed() -> None:
                         source=data.get("name", "План Шейко"),
                         payload=program,
                     ))
-                    db.add(PlanAssignment(
-                        plan_id=program["id"],
-                        client_id=client.id,
-                        current_index=0,
-                        completed=[],
-                        enabled=True,
-                    ))
-            permission = db.get(ClientPermission, (client.id, "plans"))
-            if not permission:
-                db.add(ClientPermission(client_id=client.id, section="plans", enabled=True))
 
+        base_template = here.parents[1] / "data" / "base_plans.json"
+        if base_template.exists():
+            base_data = json.loads(base_template.read_text(encoding="utf-8"))
+            for program in base_data.get("programs", []):
+                if not db.get(ImportedPlan, program["id"]):
+                    db.add(ImportedPlan(
+                        id=program["id"],
+                        owner_id=coach.id,
+                        title=program["title"],
+                        source=program.get("source", "Базовый план"),
+                        payload=program,
+                    ))
         db.commit()
     finally:
         db.close()

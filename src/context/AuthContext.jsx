@@ -31,18 +31,23 @@ export function AuthProvider({ children }) {
   const [user, setUser] = useState(null)
   const [access, setAccess] = useState(null)
   const [preferences, setPreferences] = useState({ muscles: [], equipment: [], included: [], excluded: [] })
+  const [permissions, setPermissions] = useState({})
   const [history, setHistory] = useState([])
   const [loading, setLoading] = useState(isApiEnabled)
   const [error, setError] = useState('')
 
   const loadUserData = useCallback(async () => {
     try {
-      const [prefs, items] = await Promise.all([api.preferences(), api.history()])
+      const [prefs, items, perms] = await Promise.all([
+        api.preferences(), api.history(), api.permissions(),
+      ])
       setPreferences(prefs)
       setHistory(items)
+      setPermissions(perms || {})
     } catch {
       setPreferences({ muscles: [], equipment: [], included: [], excluded: [] })
       setHistory([])
+      setPermissions({})
     }
   }, [])
 
@@ -103,6 +108,7 @@ export function AuthProvider({ children }) {
     setAccess(null)
     setPreferences({ muscles: [], equipment: [], included: [], excluded: [] })
     setHistory([])
+    setPermissions({})
   }, [])
 
   const updateProfile = useCallback(async (patch) => {
@@ -135,6 +141,7 @@ export function AuthProvider({ children }) {
     access,
     subscription: access?.subscription ?? null,
     preferences,
+    permissions,
     history,
     loading,
     error,
@@ -147,7 +154,7 @@ export function AuthProvider({ children }) {
     setAvatar,
     refreshHistory,
     refreshAccess: loadAccess,
-  }), [user, access, preferences, history, loading, error, login, register, logout, updateProfile, updatePreferences, setAvatar, refreshHistory, loadAccess])
+  }), [user, access, preferences, permissions, history, loading, error, login, register, logout, updateProfile, updatePreferences, setAvatar, refreshHistory, loadAccess])
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>
 }

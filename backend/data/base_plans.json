@@ -1,0 +1,2285 @@
+{
+  "name": "Базовые планы",
+  "programs": [
+    {
+      "id": "base-upper-lower",
+      "title": "Upper / Lower",
+      "source": "Базовый план",
+      "description": "4 тренировки в неделю: верх и низ тела чередуются.",
+      "days": [
+        {
+          "name": "Пн — Верх A",
+          "muscles": [
+            "back",
+            "biceps",
+            "chest",
+            "front_delts",
+            "rear_delts"
+          ],
+          "exercises": [
+            {
+              "id": "bench_press",
+              "catalog_id": "bench_press",
+              "name": "Жим штанги лёжа",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6–10",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "triceps": 0.5,
+                "front_delts": 0.5
+              },
+              "rest": 120
+            },
+            {
+              "id": "barbell_row",
+              "catalog_id": "barbell_row",
+              "name": "Тяга штанги в наклоне",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "lats": 0.4,
+                "biceps": 0.4,
+                "rear_delts": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "ohp",
+              "catalog_id": "ohp",
+              "name": "Жим штанги standing",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "front_delts",
+              "secondary": {
+                "side_delts": 0.5,
+                "triceps": 0.5,
+                "abs": 0.2
+              },
+              "rest": 120
+            },
+            {
+              "id": "face_pull",
+              "catalog_id": "face_pull",
+              "name": "Тяга каната к лицу",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "15–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "rear_delts",
+              "secondary": {
+                "back": 0.3
+              },
+              "rest": 60
+            },
+            {
+              "id": "bicep_curl",
+              "catalog_id": "bicep_curl",
+              "name": "Сгибание рук с гантелями",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "biceps",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Вт — Низ A",
+          "muscles": [
+            "abs",
+            "calves",
+            "hamstrings",
+            "quads"
+          ],
+          "exercises": [
+            {
+              "id": "squat",
+              "catalog_id": "squat",
+              "name": "Приседания со штангой",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "quads",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.3,
+                "abs": 0.3
+              },
+              "rest": 150
+            },
+            {
+              "id": "romanian_deadlift",
+              "catalog_id": "romanian_deadlift",
+              "name": "Румынская тяга",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "hamstrings",
+              "secondary": {
+                "glutes": 0.7,
+                "back": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "leg_press",
+              "catalog_id": "leg_press",
+              "name": "Жим ногами",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "quads",
+              "secondary": {
+                "glutes": 0.5,
+                "hamstrings": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "calf_raise",
+              "catalog_id": "calf_raise",
+              "name": "Подъём на носки",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "15–25",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "calves",
+              "secondary": {},
+              "rest": 60
+            },
+            {
+              "id": "plank",
+              "catalog_id": "plank",
+              "name": "Планка",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "45 сек",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "abs",
+              "secondary": {
+                "front_delts": 0.2
+              },
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Чт — Верх B",
+          "muscles": [
+            "back",
+            "chest",
+            "lats",
+            "side_delts",
+            "triceps"
+          ],
+          "exercises": [
+            {
+              "id": "incline_db_press",
+              "catalog_id": "incline_db_press",
+              "name": "Жим гантелей на наклонной",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "front_delts": 0.5,
+                "triceps": 0.4
+              },
+              "rest": 90
+            },
+            {
+              "id": "lat_pulldown",
+              "catalog_id": "lat_pulldown",
+              "name": "Тяга верхнего блока",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "lats",
+              "secondary": {
+                "biceps": 0.4,
+                "back": 0.3
+              },
+              "rest": 90
+            },
+            {
+              "id": "seated_row",
+              "catalog_id": "seated_row",
+              "name": "Тяга горизонтального блока",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "lats": 0.3,
+                "biceps": 0.4,
+                "rear_delts": 0.3
+              },
+              "rest": 90
+            },
+            {
+              "id": "lateral_raise",
+              "catalog_id": "lateral_raise",
+              "name": "Разведение гантелей в стороны",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "side_delts",
+              "secondary": {
+                "front_delts": 0.2
+              },
+              "rest": 60
+            },
+            {
+              "id": "tricep_pushdown",
+              "catalog_id": "tricep_pushdown",
+              "name": "Разгибание рук на блоке",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "triceps",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Пт — Низ B",
+          "muscles": [
+            "abs",
+            "back",
+            "glutes",
+            "hamstrings",
+            "quads"
+          ],
+          "exercises": [
+            {
+              "id": "deadlift",
+              "catalog_id": "deadlift",
+              "name": "Становая тяга",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5–8",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.6,
+                "quads": 0.3,
+                "abs": 0.3
+              },
+              "rest": 180
+            },
+            {
+              "id": "lunge",
+              "catalog_id": "lunge",
+              "name": "Выпады",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10 на ногу",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "quads",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.3
+              },
+              "rest": 90
+            },
+            {
+              "id": "leg_curl",
+              "catalog_id": "leg_curl",
+              "name": "Сгибание ног в тренажёре",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "hamstrings",
+              "secondary": {
+                "calves": 0.2
+              },
+              "rest": 75
+            },
+            {
+              "id": "hip_thrust",
+              "catalog_id": "hip_thrust",
+              "name": "Толчок таза",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "glutes",
+              "secondary": {
+                "hamstrings": 0.4,
+                "quads": 0.2
+              },
+              "rest": 120
+            },
+            {
+              "id": "hanging_leg_raise",
+              "catalog_id": "hanging_leg_raise",
+              "name": "Подъём ног в висе",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "abs",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base-full-body",
+      "title": "Full Body",
+      "source": "Базовый план",
+      "description": "3 тренировки в неделю на всё тело — идеально для новичков.",
+      "days": [
+        {
+          "name": "Пн — Всё тело A",
+          "muscles": [
+            "abs",
+            "back",
+            "chest",
+            "quads"
+          ],
+          "exercises": [
+            {
+              "id": "squat",
+              "catalog_id": "squat",
+              "name": "Приседания со штангой",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "quads",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.3,
+                "abs": 0.3
+              },
+              "rest": 150
+            },
+            {
+              "id": "bench_press",
+              "catalog_id": "bench_press",
+              "name": "Жим штанги лёжа",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6–10",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "triceps": 0.5,
+                "front_delts": 0.5
+              },
+              "rest": 120
+            },
+            {
+              "id": "barbell_row",
+              "catalog_id": "barbell_row",
+              "name": "Тяга штанги в наклоне",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "lats": 0.4,
+                "biceps": 0.4,
+                "rear_delts": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "pushup",
+              "catalog_id": "pushup",
+              "name": "Отжимания",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "triceps": 0.4,
+                "front_delts": 0.3,
+                "abs": 0.2
+              },
+              "rest": 60
+            },
+            {
+              "id": "plank",
+              "catalog_id": "plank",
+              "name": "Планка",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "45 сек",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "abs",
+              "secondary": {
+                "front_delts": 0.2
+              },
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Ср — Всё тело B",
+          "muscles": [
+            "abs",
+            "back",
+            "biceps",
+            "front_delts",
+            "lats"
+          ],
+          "exercises": [
+            {
+              "id": "deadlift",
+              "catalog_id": "deadlift",
+              "name": "Становая тяга",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5–8",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.6,
+                "quads": 0.3,
+                "abs": 0.3
+              },
+              "rest": 180
+            },
+            {
+              "id": "ohp",
+              "catalog_id": "ohp",
+              "name": "Жим штанги standing",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "front_delts",
+              "secondary": {
+                "side_delts": 0.5,
+                "triceps": 0.5,
+                "abs": 0.2
+              },
+              "rest": 120
+            },
+            {
+              "id": "lat_pulldown",
+              "catalog_id": "lat_pulldown",
+              "name": "Тяга верхнего блока",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "lats",
+              "secondary": {
+                "biceps": 0.4,
+                "back": 0.3
+              },
+              "rest": 90
+            },
+            {
+              "id": "bicep_curl",
+              "catalog_id": "bicep_curl",
+              "name": "Сгибание рук с гантелями",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "biceps",
+              "secondary": {},
+              "rest": 60
+            },
+            {
+              "id": "cable_crunch",
+              "catalog_id": "cable_crunch",
+              "name": "Скручивания на блоке",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "abs",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Пт — Всё тело C",
+          "muscles": [
+            "abs",
+            "back",
+            "chest",
+            "quads",
+            "triceps"
+          ],
+          "exercises": [
+            {
+              "id": "goblet_squat",
+              "catalog_id": "goblet_squat",
+              "name": "Приседания с гирей",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "quads",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.3,
+                "abs": 0.3
+              },
+              "rest": 90
+            },
+            {
+              "id": "incline_db_press",
+              "catalog_id": "incline_db_press",
+              "name": "Жим гантелей на наклонной",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "front_delts": 0.5,
+                "triceps": 0.4
+              },
+              "rest": 90
+            },
+            {
+              "id": "seated_row",
+              "catalog_id": "seated_row",
+              "name": "Тяга горизонтального блока",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "lats": 0.3,
+                "biceps": 0.4,
+                "rear_delts": 0.3
+              },
+              "rest": 90
+            },
+            {
+              "id": "tricep_pushdown",
+              "catalog_id": "tricep_pushdown",
+              "name": "Разгибание рук на блоке",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "triceps",
+              "secondary": {},
+              "rest": 60
+            },
+            {
+              "id": "hanging_leg_raise",
+              "catalog_id": "hanging_leg_raise",
+              "name": "Подъём ног в висе",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "abs",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base-ppl",
+      "title": "Push / Pull / Legs",
+      "source": "Базовый план",
+      "description": "3–6 тренировок: толкающие, тянущие мышцы и ноги.",
+      "days": [
+        {
+          "name": "Пн — Push",
+          "muscles": [
+            "chest",
+            "front_delts",
+            "side_delts",
+            "triceps"
+          ],
+          "exercises": [
+            {
+              "id": "bench_press",
+              "catalog_id": "bench_press",
+              "name": "Жим штанги лёжа",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6–10",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "triceps": 0.5,
+                "front_delts": 0.5
+              },
+              "rest": 120
+            },
+            {
+              "id": "ohp",
+              "catalog_id": "ohp",
+              "name": "Жим штанги standing",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "front_delts",
+              "secondary": {
+                "side_delts": 0.5,
+                "triceps": 0.5,
+                "abs": 0.2
+              },
+              "rest": 120
+            },
+            {
+              "id": "lateral_raise",
+              "catalog_id": "lateral_raise",
+              "name": "Разведение гантелей в стороны",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "side_delts",
+              "secondary": {
+                "front_delts": 0.2
+              },
+              "rest": 60
+            },
+            {
+              "id": "tricep_pushdown",
+              "catalog_id": "tricep_pushdown",
+              "name": "Разгибание рук на блоке",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "triceps",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Вт — Pull",
+          "muscles": [
+            "back",
+            "biceps",
+            "lats",
+            "rear_delts"
+          ],
+          "exercises": [
+            {
+              "id": "pullup",
+              "catalog_id": "pullup",
+              "name": "Подтягивания",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6–12",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "lats",
+              "secondary": {
+                "back": 0.5,
+                "biceps": 0.5,
+                "rear_delts": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "barbell_row",
+              "catalog_id": "barbell_row",
+              "name": "Тяга штанги в наклоне",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "lats": 0.4,
+                "biceps": 0.4,
+                "rear_delts": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "face_pull",
+              "catalog_id": "face_pull",
+              "name": "Тяга каната к лицу",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "15–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "rear_delts",
+              "secondary": {
+                "back": 0.3
+              },
+              "rest": 60
+            },
+            {
+              "id": "bicep_curl",
+              "catalog_id": "bicep_curl",
+              "name": "Сгибание рук с гантелями",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "biceps",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Ср — Legs",
+          "muscles": [
+            "calves",
+            "hamstrings",
+            "quads"
+          ],
+          "exercises": [
+            {
+              "id": "squat",
+              "catalog_id": "squat",
+              "name": "Приседания со штангой",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "quads",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.3,
+                "abs": 0.3
+              },
+              "rest": 150
+            },
+            {
+              "id": "romanian_deadlift",
+              "catalog_id": "romanian_deadlift",
+              "name": "Румынская тяга",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "hamstrings",
+              "secondary": {
+                "glutes": 0.7,
+                "back": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "leg_press",
+              "catalog_id": "leg_press",
+              "name": "Жим ногами",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "quads",
+              "secondary": {
+                "glutes": 0.5,
+                "hamstrings": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "calf_raise",
+              "catalog_id": "calf_raise",
+              "name": "Подъём на носки",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "15–25",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "calves",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Чт — Push",
+          "muscles": [
+            "chest",
+            "side_delts",
+            "triceps"
+          ],
+          "exercises": [
+            {
+              "id": "incline_db_press",
+              "catalog_id": "incline_db_press",
+              "name": "Жим гантелей на наклонной",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "front_delts": 0.5,
+                "triceps": 0.4
+              },
+              "rest": 90
+            },
+            {
+              "id": "lateral_raise",
+              "catalog_id": "lateral_raise",
+              "name": "Разведение гантелей в стороны",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "side_delts",
+              "secondary": {
+                "front_delts": 0.2
+              },
+              "rest": 60
+            },
+            {
+              "id": "skullcrusher",
+              "catalog_id": "skullcrusher",
+              "name": "Разгибание рук лёжа",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "triceps",
+              "secondary": {},
+              "rest": 75
+            },
+            {
+              "id": "pushup",
+              "catalog_id": "pushup",
+              "name": "Отжимания",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "triceps": 0.4,
+                "front_delts": 0.3,
+                "abs": 0.2
+              },
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Пт — Pull",
+          "muscles": [
+            "back",
+            "biceps",
+            "lats",
+            "rear_delts"
+          ],
+          "exercises": [
+            {
+              "id": "lat_pulldown",
+              "catalog_id": "lat_pulldown",
+              "name": "Тяга верхнего блока",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "lats",
+              "secondary": {
+                "biceps": 0.4,
+                "back": 0.3
+              },
+              "rest": 90
+            },
+            {
+              "id": "seated_row",
+              "catalog_id": "seated_row",
+              "name": "Тяга горизонтального блока",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "lats": 0.3,
+                "biceps": 0.4,
+                "rear_delts": 0.3
+              },
+              "rest": 90
+            },
+            {
+              "id": "rear_delt_fly",
+              "catalog_id": "rear_delt_fly",
+              "name": "Разведение в наклоне",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "rear_delts",
+              "secondary": {
+                "back": 0.2
+              },
+              "rest": 60
+            },
+            {
+              "id": "bicep_curl",
+              "catalog_id": "bicep_curl",
+              "name": "Сгибание рук с гантелями",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "biceps",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Сб — Legs",
+          "muscles": [
+            "back",
+            "calves",
+            "hamstrings",
+            "quads"
+          ],
+          "exercises": [
+            {
+              "id": "deadlift",
+              "catalog_id": "deadlift",
+              "name": "Становая тяга",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5–8",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.6,
+                "quads": 0.3,
+                "abs": 0.3
+              },
+              "rest": 180
+            },
+            {
+              "id": "lunge",
+              "catalog_id": "lunge",
+              "name": "Выпады",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10 на ногу",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "quads",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.3
+              },
+              "rest": 90
+            },
+            {
+              "id": "leg_curl",
+              "catalog_id": "leg_curl",
+              "name": "Сгибание ног в тренажёре",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "hamstrings",
+              "secondary": {
+                "calves": 0.2
+              },
+              "rest": 75
+            },
+            {
+              "id": "calf_raise",
+              "catalog_id": "calf_raise",
+              "name": "Подъём на носки",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "15–25",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "calves",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base-full-body-ab",
+      "title": "Full Body A / B",
+      "source": "Базовый план",
+      "description": "Чередование двух тренировок; следующая неделя начинается с B.",
+      "days": [
+        {
+          "name": "Пн — A",
+          "muscles": [
+            "abs",
+            "back",
+            "chest",
+            "quads"
+          ],
+          "exercises": [
+            {
+              "id": "squat",
+              "catalog_id": "squat",
+              "name": "Приседания со штангой",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "quads",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.3,
+                "abs": 0.3
+              },
+              "rest": 150
+            },
+            {
+              "id": "bench_press",
+              "catalog_id": "bench_press",
+              "name": "Жим штанги лёжа",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6–10",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "triceps": 0.5,
+                "front_delts": 0.5
+              },
+              "rest": 120
+            },
+            {
+              "id": "barbell_row",
+              "catalog_id": "barbell_row",
+              "name": "Тяга штанги в наклоне",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "lats": 0.4,
+                "biceps": 0.4,
+                "rear_delts": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "plank",
+              "catalog_id": "plank",
+              "name": "Планка",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "45 сек",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "abs",
+              "secondary": {
+                "front_delts": 0.2
+              },
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Ср — B",
+          "muscles": [
+            "abs",
+            "back",
+            "front_delts",
+            "lats"
+          ],
+          "exercises": [
+            {
+              "id": "deadlift",
+              "catalog_id": "deadlift",
+              "name": "Становая тяга",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5–8",
+                  "sets": "2",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.6,
+                "quads": 0.3,
+                "abs": 0.3
+              },
+              "rest": 180
+            },
+            {
+              "id": "ohp",
+              "catalog_id": "ohp",
+              "name": "Жим штанги standing",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "2",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "front_delts",
+              "secondary": {
+                "side_delts": 0.5,
+                "triceps": 0.5,
+                "abs": 0.2
+              },
+              "rest": 120
+            },
+            {
+              "id": "lat_pulldown",
+              "catalog_id": "lat_pulldown",
+              "name": "Тяга верхнего блока",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "lats",
+              "secondary": {
+                "biceps": 0.4,
+                "back": 0.3
+              },
+              "rest": 90
+            },
+            {
+              "id": "cable_crunch",
+              "catalog_id": "cable_crunch",
+              "name": "Скручивания на блоке",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "abs",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Пт — A",
+          "muscles": [
+            "abs",
+            "back",
+            "chest",
+            "quads"
+          ],
+          "exercises": [
+            {
+              "id": "squat",
+              "catalog_id": "squat",
+              "name": "Приседания со штангой",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "quads",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.3,
+                "abs": 0.3
+              },
+              "rest": 150
+            },
+            {
+              "id": "bench_press",
+              "catalog_id": "bench_press",
+              "name": "Жим штанги лёжа",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6–10",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "triceps": 0.5,
+                "front_delts": 0.5
+              },
+              "rest": 120
+            },
+            {
+              "id": "barbell_row",
+              "catalog_id": "barbell_row",
+              "name": "Тяга штанги в наклоне",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "lats": 0.4,
+                "biceps": 0.4,
+                "rear_delts": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "plank",
+              "catalog_id": "plank",
+              "name": "Планка",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "45 сек",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "abs",
+              "secondary": {
+                "front_delts": 0.2
+              },
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Вт — B",
+          "muscles": [
+            "abs",
+            "back",
+            "front_delts",
+            "lats"
+          ],
+          "exercises": [
+            {
+              "id": "deadlift",
+              "catalog_id": "deadlift",
+              "name": "Становая тяга",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5–8",
+                  "sets": "2",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.6,
+                "quads": 0.3,
+                "abs": 0.3
+              },
+              "rest": 180
+            },
+            {
+              "id": "ohp",
+              "catalog_id": "ohp",
+              "name": "Жим штанги standing",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "2",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "front_delts",
+              "secondary": {
+                "side_delts": 0.5,
+                "triceps": 0.5,
+                "abs": 0.2
+              },
+              "rest": 120
+            },
+            {
+              "id": "lat_pulldown",
+              "catalog_id": "lat_pulldown",
+              "name": "Тяга верхнего блока",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "lats",
+              "secondary": {
+                "biceps": 0.4,
+                "back": 0.3
+              },
+              "rest": 90
+            },
+            {
+              "id": "cable_crunch",
+              "catalog_id": "cable_crunch",
+              "name": "Скручивания на блоке",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "abs",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Чт — A",
+          "muscles": [
+            "abs",
+            "back",
+            "chest",
+            "quads"
+          ],
+          "exercises": [
+            {
+              "id": "squat",
+              "catalog_id": "squat",
+              "name": "Приседания со штангой",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "quads",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.3,
+                "abs": 0.3
+              },
+              "rest": 150
+            },
+            {
+              "id": "bench_press",
+              "catalog_id": "bench_press",
+              "name": "Жим штанги лёжа",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6–10",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "triceps": 0.5,
+                "front_delts": 0.5
+              },
+              "rest": 120
+            },
+            {
+              "id": "barbell_row",
+              "catalog_id": "barbell_row",
+              "name": "Тяга штанги в наклоне",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "lats": 0.4,
+                "biceps": 0.4,
+                "rear_delts": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "plank",
+              "catalog_id": "plank",
+              "name": "Планка",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "45 сек",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "abs",
+              "secondary": {
+                "front_delts": 0.2
+              },
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Сб — B",
+          "muscles": [
+            "abs",
+            "back",
+            "front_delts",
+            "lats"
+          ],
+          "exercises": [
+            {
+              "id": "deadlift",
+              "catalog_id": "deadlift",
+              "name": "Становая тяга",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "5–8",
+                  "sets": "2",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.6,
+                "quads": 0.3,
+                "abs": 0.3
+              },
+              "rest": 180
+            },
+            {
+              "id": "ohp",
+              "catalog_id": "ohp",
+              "name": "Жим штанги standing",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "2",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "front_delts",
+              "secondary": {
+                "side_delts": 0.5,
+                "triceps": 0.5,
+                "abs": 0.2
+              },
+              "rest": 120
+            },
+            {
+              "id": "lat_pulldown",
+              "catalog_id": "lat_pulldown",
+              "name": "Тяга верхнего блока",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "lats",
+              "secondary": {
+                "biceps": 0.4,
+                "back": 0.3
+              },
+              "rest": 90
+            },
+            {
+              "id": "cable_crunch",
+              "catalog_id": "cable_crunch",
+              "name": "Скручивания на блоке",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "abs",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base-bro-split",
+      "title": "Bro Split",
+      "source": "Базовый план",
+      "description": "5 тренировок: одна крупная группа мышц в день.",
+      "days": [
+        {
+          "name": "Пн — Грудь",
+          "muscles": [
+            "chest"
+          ],
+          "exercises": [
+            {
+              "id": "bench_press",
+              "catalog_id": "bench_press",
+              "name": "Жим штанги лёжа",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6–10",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "triceps": 0.5,
+                "front_delts": 0.5
+              },
+              "rest": 120
+            },
+            {
+              "id": "incline_db_press",
+              "catalog_id": "incline_db_press",
+              "name": "Жим гантелей на наклонной",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "front_delts": 0.5,
+                "triceps": 0.4
+              },
+              "rest": 90
+            },
+            {
+              "id": "pushup",
+              "catalog_id": "pushup",
+              "name": "Отжимания",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "chest",
+              "secondary": {
+                "triceps": 0.4,
+                "front_delts": 0.3,
+                "abs": 0.2
+              },
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Вт — Спина",
+          "muscles": [
+            "back",
+            "lats"
+          ],
+          "exercises": [
+            {
+              "id": "pullup",
+              "catalog_id": "pullup",
+              "name": "Подтягивания",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "6–12",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "lats",
+              "secondary": {
+                "back": 0.5,
+                "biceps": 0.5,
+                "rear_delts": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "barbell_row",
+              "catalog_id": "barbell_row",
+              "name": "Тяга штанги в наклоне",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "lats": 0.4,
+                "biceps": 0.4,
+                "rear_delts": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "seated_row",
+              "catalog_id": "seated_row",
+              "name": "Тяга горизонтального блока",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "back",
+              "secondary": {
+                "lats": 0.3,
+                "biceps": 0.4,
+                "rear_delts": 0.3
+              },
+              "rest": 90
+            }
+          ]
+        },
+        {
+          "name": "Ср — Плечи",
+          "muscles": [
+            "front_delts",
+            "rear_delts",
+            "side_delts"
+          ],
+          "exercises": [
+            {
+              "id": "ohp",
+              "catalog_id": "ohp",
+              "name": "Жим штанги standing",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "front_delts",
+              "secondary": {
+                "side_delts": 0.5,
+                "triceps": 0.5,
+                "abs": 0.2
+              },
+              "rest": 120
+            },
+            {
+              "id": "lateral_raise",
+              "catalog_id": "lateral_raise",
+              "name": "Разведение гантелей в стороны",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "side_delts",
+              "secondary": {
+                "front_delts": 0.2
+              },
+              "rest": 60
+            },
+            {
+              "id": "face_pull",
+              "catalog_id": "face_pull",
+              "name": "Тяга каната к лицу",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "15–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "rear_delts",
+              "secondary": {
+                "back": 0.3
+              },
+              "rest": 60
+            },
+            {
+              "id": "rear_delt_fly",
+              "catalog_id": "rear_delt_fly",
+              "name": "Разведение в наклоне",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–20",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "rear_delts",
+              "secondary": {
+                "back": 0.2
+              },
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Чт — Ноги",
+          "muscles": [
+            "calves",
+            "hamstrings",
+            "quads"
+          ],
+          "exercises": [
+            {
+              "id": "squat",
+              "catalog_id": "squat",
+              "name": "Приседания со штангой",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "8–12",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "quads",
+              "secondary": {
+                "glutes": 0.6,
+                "hamstrings": 0.3,
+                "abs": 0.3
+              },
+              "rest": 150
+            },
+            {
+              "id": "romanian_deadlift",
+              "catalog_id": "romanian_deadlift",
+              "name": "Румынская тяга",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "hamstrings",
+              "secondary": {
+                "glutes": 0.7,
+                "back": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "leg_press",
+              "catalog_id": "leg_press",
+              "name": "Жим ногами",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "quads",
+              "secondary": {
+                "glutes": 0.5,
+                "hamstrings": 0.3
+              },
+              "rest": 120
+            },
+            {
+              "id": "calf_raise",
+              "catalog_id": "calf_raise",
+              "name": "Подъём на носки",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "15–25",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "calves",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "name": "Пт — Руки",
+          "muscles": [
+            "abs",
+            "biceps",
+            "triceps"
+          ],
+          "exercises": [
+            {
+              "id": "bicep_curl",
+              "catalog_id": "bicep_curl",
+              "name": "Сгибание рук с гантелями",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "biceps",
+              "secondary": {},
+              "rest": 60
+            },
+            {
+              "id": "tricep_pushdown",
+              "catalog_id": "tricep_pushdown",
+              "name": "Разгибание рук на блоке",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "12–15",
+                  "sets": "4",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "triceps",
+              "secondary": {},
+              "rest": 60
+            },
+            {
+              "id": "skullcrusher",
+              "catalog_id": "skullcrusher",
+              "name": "Разгибание рук лёжа",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–12",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "triceps",
+              "secondary": {},
+              "rest": 75
+            },
+            {
+              "id": "hanging_leg_raise",
+              "catalog_id": "hanging_leg_raise",
+              "name": "Подъём ног в висе",
+              "max_key": null,
+              "sets": [
+                {
+                  "percent": null,
+                  "reps": "10–15",
+                  "sets": "3",
+                  "weight": null
+                }
+              ],
+              "primary_muscle": "abs",
+              "secondary": {},
+              "rest": 60
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -147,13 +147,20 @@ def available_plans(user=Depends(require_section("plans")), db: Session = Depend
     if user.role == Role.trainer:
         plans = db.scalars(select(ImportedPlan)).all()
         return [{"id": p.id, "title": p.title, "source": p.source} for p in plans]
+    result = []
+    # Базовые планы доступны всем без назначения.
+    base_plans = db.scalars(
+        select(ImportedPlan).where(ImportedPlan.source == "Базовый план")
+    ).all()
+    for plan in base_plans:
+        result.append({"id": plan.id, "title": plan.title, "source": plan.source})
+
     assignments = db.scalars(
         select(PlanAssignment).where(PlanAssignment.client_id == user.id, PlanAssignment.enabled.is_(True))
     ).all()
-    result = []
     for assignment in assignments:
         plan = db.get(ImportedPlan, assignment.plan_id)
-        if plan:
+        if plan and plan.source != "Базовый план":
             result.append({
                 "id": plan.id,
                 "title": plan.title,
@@ -178,7 +185,7 @@ def read_plan(plan_id: str, user=Depends(require_section("plans")), db: Session 
                 PlanAssignment.enabled.is_(True),
             )
         )
-        if not assignment:
+        if not assignment and plan.source != "Базовый план":
             raise error("ACCESS_DENIED", "План не назначен вам")
     maxes = get_maxes(db, user.id)
     result = with_weights(plan.payload, maxes)

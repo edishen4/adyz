@@ -5,16 +5,35 @@ import ClientWorkouts from '../components/workouts/ClientWorkouts'
 import WorkoutBuilderScreen from './WorkoutBuilderScreen'
 import WorkoutLogScreen from './WorkoutLogScreen'
 
-const MODES = [
+const TRAINER_MODES = [
   { id: 'builder', name: 'Конструктор' },
   { id: 'log', name: 'Журнал' },
 ]
 
-export default function WorkoutsScreen({ onNavigate }) {
-  const { user } = useAuth()
-  const [mode, setMode] = useState('builder')
+const CLIENT_MODES = [
+  { id: 'my', name: 'Мои тренировки' },
+  { id: 'builder', name: 'Свой план' },
+]
 
-  if (user?.role !== 'trainer') return <ClientWorkouts onNavigate={onNavigate} />
+export default function WorkoutsScreen({ onNavigate }) {
+  const { user, permissions } = useAuth()
+  const [trainerMode, setTrainerMode] = useState('builder')
+  const [clientMode, setClientMode] = useState('my')
+  const isTrainer = user?.role === 'trainer'
+  const canBuild = isTrainer || Boolean(permissions?.builder)
+
+  if (!isTrainer && !canBuild) return <ClientWorkouts onNavigate={onNavigate} />
+
+  if (!isTrainer) {
+    return (
+      <div className="stack">
+        <SegmentedTabs options={CLIENT_MODES} value={clientMode} onChange={setClientMode} />
+        {clientMode === 'my'
+          ? <ClientWorkouts onNavigate={onNavigate} />
+          : <WorkoutBuilderScreen />}
+      </div>
+    )
+  }
 
   return (
     <div className="stack">
@@ -23,11 +42,11 @@ export default function WorkoutsScreen({ onNavigate }) {
         <div>
           <span className="workout-intro__label">ТРЕНИРОВКИ</span>
           <h2>Управление программами</h2>
-          <p>Создавайте программы и ведите журнал тренировок подопечных.</p>
+          <p>Создавайте программы, назначайте их подопечным и ведите журнал.</p>
         </div>
       </div>
-      <SegmentedTabs options={MODES} value={mode} onChange={setMode} />
-      {mode === 'builder' ? <WorkoutBuilderScreen /> : <WorkoutLogScreen />}
+      <SegmentedTabs options={TRAINER_MODES} value={trainerMode} onChange={setTrainerMode} />
+      {trainerMode === 'builder' ? <WorkoutBuilderScreen /> : <WorkoutLogScreen />}
     </div>
   )
 }

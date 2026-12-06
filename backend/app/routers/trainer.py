@@ -19,6 +19,29 @@ def latest_subscription(db: Session, client_id: int) -> Subscription | None:
     )
 
 
+@router.delete("/clients/{client_id}", status_code=status.HTTP_204_NO_CONTENT)
+def delete_client(
+    client_id: int,
+    db: Session = Depends(get_db),
+    trainer: User = Depends(require_roles(Role.trainer)),
+):
+    client = db.get(User, client_id)
+    if not client or client.role != Role.client:
+        raise error("NOT_FOUND", "Подопечный не найден", 404)
+
+    linked = db.scalar(
+        select(Subscription).where(
+            Subscription.client_id == client_id,
+            Subscription.trainer_id == trainer.id,
+        )
+    )
+    if not linked:
+        raise error("FORBIDDEN", "Подопечный не закреплён за этим тренером")
+
+    db.delete(client)
+    db.commit()
+
+
 @router.get("/clients", response_model=list[ClientOut])
 def list_clients(db: Session = Depends(get_db), trainer: User = Depends(require_roles(Role.trainer))):
     client_ids = db.scalars(

@@ -28,6 +28,7 @@ DEFAULT_LIMITS = {
 
 # Каждый коэффициент — доля подхода, которую получает мышца.
 EXERCISES = [
+    {"id": "goblet_squat", "name": "Приседания с гирей", "category": "Ноги", "equipment": "kettlebell", "primary_muscle": "quads", "secondary": {"glutes": 0.6, "hamstrings": 0.3, "abs": 0.3}, "default_sets": 3, "default_reps": "10–15", "default_rest": 90},
     {"id": "bench_press", "name": "Жим штанги лёжа", "category": "Грудь", "equipment": "barbell", "primary_muscle": "chest", "secondary": {"triceps": 0.5, "front_delts": 0.5}, "default_sets": 4, "default_reps": "6–10", "default_rest": 120},
     {"id": "incline_db_press", "name": "Жим гантелей на наклонной", "category": "Грудь", "equipment": "dumbbells", "primary_muscle": "chest", "secondary": {"front_delts": 0.5, "triceps": 0.4}, "default_sets": 3, "default_reps": "8–12", "default_rest": 90},
     {"id": "pushup", "name": "Отжимания", "category": "Грудь", "equipment": "bodyweight", "primary_muscle": "chest", "secondary": {"triceps": 0.4, "front_delts": 0.3, "abs": 0.2}, "default_sets": 3, "default_reps": "12–20", "default_rest": 60},

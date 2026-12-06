@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Apple, ArrowRight, Bell, ChevronLeft, ChevronRight, ClipboardList, Dumbbell, Flame, Play, Quote, UserRound } from 'lucide-react'
+import { Apple, ArrowRight, Bell, ChevronLeft, ChevronRight, ClipboardList, Dumbbell, Flame, Info, Play, Quote, UserRound, X } from 'lucide-react'
 import { useApp } from '../context/AppContext'
 import { QUOTES } from '../data/quotes'
 import { localDb } from '../services/localDatabase'
@@ -15,6 +15,14 @@ export default function HomeScreen({ onNavigate, onOpenProgram }) {
   const [lastWeightDate, setLastWeightDate] = useState(null)
   const [hasPlans, setHasPlans] = useState(false)
   const [quoteIndex, setQuoteIndex] = useState(0)
+  const [showGuide, setShowGuide] = useState(() => {
+    try { return localStorage.getItem('adyz-guide-seen') !== '1' } catch { return true }
+  })
+
+  const closeGuide = () => {
+    setShowGuide(false)
+    try { localStorage.setItem('adyz-guide-seen', '1') } catch { /* ignore */ }
+  }
 
   useEffect(() => {
     localDb.getWeightLogs().then((logs) => setLastWeightDate(logs[0]?.date ?? null)).catch(() => {})
@@ -39,6 +47,20 @@ export default function HomeScreen({ onNavigate, onOpenProgram }) {
         <h2>Привет, {firstName}!</h2>
         <p>Продолжаем путь к телу мечты.</p>
       </section>
+
+      {showGuide && (
+        <Card className="guide-card animate-in">
+          <div className="guide-card__head">
+            <span><Info size={17} /> С чего начать</span>
+            <button type="button" className="icon-btn icon-btn--plain" onClick={closeGuide} aria-label="Скрыть подсказку"><X size={16} /></button>
+          </div>
+          <div className="guide-card__steps">
+            <button type="button" onClick={() => onNavigate('workouts')}><b>1</b><span>Откройте тренировку, которую назначил тренер</span><ArrowRight size={15} /></button>
+            <button type="button" onClick={() => onNavigate('nutrition')}><b>2</b><span>Уточните шаги и тренировки — там посчитается КБЖУ</span><ArrowRight size={15} /></button>
+            <button type="button" onClick={() => onNavigate('profile')}><b>3</b><span>Раз в неделю записывайте вес, чтобы видеть прогресс</span><ArrowRight size={15} /></button>
+          </div>
+        </Card>
+      )}
 
       {daysSinceWeight >= 7 && (
         <button type="button" className="weigh-reminder animate-in" onClick={() => onNavigate('profile')}>

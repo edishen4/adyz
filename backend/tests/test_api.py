@@ -27,11 +27,29 @@ def tokens(client):
         "/api/v1/auth/login",
         json={"email": "coach@adyz.app", "password": "adyz2026"},
     ).json()["access_token"]
-    client_user = client.post(
-        "/api/v1/auth/login",
-        json={"email": "client@adyz.app", "password": "adyz2026"},
-    ).json()["access_token"]
-    return {"trainer": trainer, "client": client_user}
+    registered = client.post(
+        "/api/v1/auth/register",
+        json={"email": "client@adyz.app", "password": "adyz2026", "full_name": "Test Client"},
+    ).json()
+    client_user = registered["access_token"]
+    client_id = registered["user"]["id"]
+
+    client.post(
+        f"/api/v1/trainer/clients/{client_id}/subscription",
+        headers=auth(trainer),
+        json={"months": 1, "note": "test"},
+    )
+    client.post(
+        f"/api/v1/trainer/clients/{client_id}/assign-plan",
+        headers=auth(trainer),
+        json={"plan_id": "sheiko-plan", "enabled": True},
+    )
+    client.put(
+        f"/api/v1/trainer/clients/{client_id}/permissions/plans",
+        headers=auth(trainer),
+        json={"section": "plans", "enabled": True},
+    )
+    return {"trainer": trainer, "client": client_user, "client_id": client_id}
 
 
 def auth(token):
@@ -93,7 +111,7 @@ def test_program_volume_limit(client, tokens):
         "days_per_week": 1, "split_type": "custom",
         "days": [{"name": "День 1", "muscles": ["chest"], "exercises": [exercise, {**exercise, "name": "Отжимания", "order_index": 1}]}],
     }
-    response = client.post("/api/v1/programs", headers=auth(tokens["trainer"]), json={**payload, "client_id": 2})
+    response = client.post("/api/v1/programs", headers=auth(tokens["trainer"]), json={**payload, "client_id": tokens["client_id"]})
     assert response.status_code == 422
     assert response.json()["detail"]["code"] == "VOLUME_LIMIT"
 

@@ -1,12 +1,12 @@
 import { useState } from 'react'
-import { ArrowRight, Lock, Mail, ShieldCheck, UserRound } from 'lucide-react'
+import { ArrowRight, Lock, Mail, UserRound } from 'lucide-react'
 import Logo from '../ui/Logo'
 import Button from '../ui/Button'
 import Card from '../ui/Card'
 
 export default function AuthScreen({ onLogin, onRegister }) {
   const [mode, setMode] = useState('login')
-  const [form, setForm] = useState({ email: 'client@adyz.app', password: 'adyz2026', full_name: '' })
+  const [form, setForm] = useState({ email: '', password: '', full_name: '' })
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
 
@@ -69,9 +69,6 @@ export default function AuthScreen({ onLogin, onRegister }) {
           </button>
         </Card>
 
-        <div className="auth-demo">
-          <ShieldCheck size={16} />
-        </div>
       </div>
     </div>
   )

@@ -36,9 +36,20 @@ async function request(path, { method = 'GET', body, auth = true } = {}) {
   const data = response.status === 204 ? null : await response.json().catch(() => null)
   if (!response.ok) {
     const detail = data?.detail
-    const error = new Error(detail?.message || detail || `Ошибка ${response.status}`)
+    let message = `Ошибка ${response.status}`
+    if (typeof detail === 'string') message = detail
+    else if (Array.isArray(detail)) {
+      message = detail.map((item) => {
+        const field = item.loc?.slice(-1)[0]
+        return field ? `${field}: ${item.msg}` : item.msg
+      }).join('; ')
+    } else if (detail?.message) message = detail.message
+    else if (detail) message = JSON.stringify(detail)
+
+    const error = new Error(message)
     error.code = detail?.code || 'REQUEST_FAILED'
     error.status = response.status
+    error.details = Array.isArray(detail) ? detail : null
     throw error
   }
   return data
@@ -73,6 +84,7 @@ export const api = {
   workoutLogs: () => request('/workout-logs'),
   saveWorkoutLog: (payload) => request('/workout-logs', { method: 'POST', body: payload }),
   preferences: () => request('/me/preferences'),
+  permissions: () => request('/me/permissions'),
   savePreferences: (payload) => request('/me/preferences', { method: 'PUT', body: payload }),
   saveAvatar: (image) => request('/me/avatar', { method: 'PATCH', body: { image } }),
   history: () => request('/me/history'),
@@ -90,4 +102,5 @@ export const api = {
   assignPlan: (clientId, planId, enabled) =>
     request(`/trainer/clients/${clientId}/assign-plan`, { method: 'POST', body: { plan_id: planId, enabled } }),
   clientAssignments: (clientId) => request(`/trainer/clients/${clientId}/assignments`),
+  deleteClient: (clientId) => request(`/trainer/clients/${clientId}`, { method: 'DELETE' }),
 }

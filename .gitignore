@@ -18,5 +18,5 @@ assets/
 capacitor.config.json
 
 # Local helper scripts and local-run launcher
-scripts/
+/scripts/
 start-local.bat
