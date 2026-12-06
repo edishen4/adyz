@@ -112,7 +112,7 @@ export default function PlansScreen() {
         setClients(list)
         const map = {}
         await Promise.all(list.map(async ({ user: client }) => {
-          try { map[client.id] = await api.permissions(client.id) } catch { map[client.id] = {} }
+          try { map[client.id] = await api.clientPermissions(client.id) } catch { map[client.id] = {} }
         }))
         setPermissions(map)
       }
@@ -301,19 +301,21 @@ export default function PlansScreen() {
       {selected && (
         <>
           {isTrainer && <button type="button" className="back-link" onClick={() => setSelected(null)}>← К списку программ</button>}
-          <Card className="maxes-card">
-            <h3>Разовые максимумы (1ПМ)</h3>
-            <p className="maxes-card__hint">Вес за 1 повторение в каждом движении — от 20 до 400 кг. От этих цифр считаются рабочие веса в программе.</p>
-            <div className="exercise-editor__grid">
-              {['squat', 'bench', 'deadlift'].map((key) => (
-                <label key={key} className="field">
-                  <span className="field__label">{key === 'squat' ? 'Присед' : key === 'bench' ? 'Жим лёжа' : 'Становая тяга'}</span>
-                  <input className="input" type="number" min="20" max="400" placeholder="например 100" value={maxes[key] ?? ''} onChange={(e) => setMaxes({ ...maxes, [key]: e.target.value })} />
-                </label>
-              ))}
-            </div>
-            <Button className="full-width" onClick={saveMaxes}><Check size={17} /> Сохранить максимумы</Button>
-          </Card>
+          {selected.source !== 'Базовый план' && (
+            <Card className="maxes-card">
+              <h3>Разовые максимумы (1ПМ)</h3>
+              <p className="maxes-card__hint">Вес за 1 повторение в каждом движении — от 20 до 400 кг. От этих цифр считаются рабочие веса в программе.</p>
+              <div className="exercise-editor__grid">
+                {['squat', 'bench', 'deadlift'].map((key) => (
+                  <label key={key} className="field">
+                    <span className="field__label">{key === 'squat' ? 'Присед' : key === 'bench' ? 'Жим лёжа' : 'Становая тяга'}</span>
+                    <input className="input" type="number" min="20" max="400" placeholder="например 100" value={maxes[key] ?? ''} onChange={(e) => setMaxes({ ...maxes, [key]: e.target.value })} />
+                  </label>
+                ))}
+              </div>
+              <Button className="full-width" onClick={saveMaxes}><Check size={17} /> Сохранить максимумы</Button>
+            </Card>
+          )}
 
           <Card className={`current-day-card ${currentDay?.type === 'test' ? 'current-day-card--test' : ''} ${currentDay?.type === 'deload' ? 'current-day-card--deload' : ''}`}>
             {currentDay?.type === 'test' ? (

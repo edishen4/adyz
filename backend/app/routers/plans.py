@@ -5,7 +5,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from ..database import get_db
-from ..deps import error, require_roles, require_section
+from ..deps import error, get_current_user, require_roles
 from ..security import safe_string
 from ..models import (
     ClientPermission, ExerciseMax, ImportedPlan, PlanAssignment, Role, User, utcnow,
@@ -143,7 +143,7 @@ def assign_plan(
 
 
 @router.get("/plans/available")
-def available_plans(user=Depends(require_section("plans")), db: Session = Depends(get_db)):
+def available_plans(user=Depends(get_current_user), db: Session = Depends(get_db)):
     if user.role == Role.trainer:
         plans = db.scalars(select(ImportedPlan)).all()
         return [{"id": p.id, "title": p.title, "source": p.source} for p in plans]
@@ -153,7 +153,19 @@ def available_plans(user=Depends(require_section("plans")), db: Session = Depend
         select(ImportedPlan).where(ImportedPlan.source == "Базовый план")
     ).all()
     for plan in base_plans:
-        result.append({"id": plan.id, "title": plan.title, "source": plan.source})
+        item = {"id": plan.id, "title": plan.title, "source": plan.source}
+        own = db.scalar(
+            select(PlanAssignment).where(
+                PlanAssignment.plan_id == plan.id,
+                PlanAssignment.client_id == user.id,
+            )
+        )
+        if own:
+            item.update({
+                "current_index": own.current_index or 0,
+                "completed": own.completed or [],
+            })
+        result.append(item)
 
     assignments = db.scalars(
         select(PlanAssignment).where(PlanAssignment.client_id == user.id, PlanAssignment.enabled.is_(True))
@@ -172,7 +184,7 @@ def available_plans(user=Depends(require_section("plans")), db: Session = Depend
 
 
 @router.get("/plans/{plan_id}")
-def read_plan(plan_id: str, user=Depends(require_section("plans")), db: Session = Depends(get_db)):
+def read_plan(plan_id: str, user=Depends(get_current_user), db: Session = Depends(get_db)):
     plan = db.get(ImportedPlan, plan_id)
     if not plan:
         raise error("NOT_FOUND", "План не найден", 404)
@@ -201,7 +213,7 @@ def read_plan(plan_id: str, user=Depends(require_section("plans")), db: Session 
 def save_maxes(
     plan_id: str,
     data: MaxesIn,
-    user=Depends(require_section("plans")),
+    user=Depends(get_current_user),
     db: Session = Depends(get_db),
 ):
     for key, value in data.model_dump().items():
@@ -220,7 +232,7 @@ def save_maxes(
 def complete_day(
     plan_id: str,
     data: CompleteDayIn,
-    user=Depends(require_section("plans")),
+    user=Depends(get_current_user),
     db: Session = Depends(get_db),
 ):
     plan = db.get(ImportedPlan, plan_id)
@@ -236,7 +248,10 @@ def complete_day(
         )
     )
     if not assignment:
-        raise error("ACCESS_DENIED", "План не назначен вам")
+        if plan.source != "Базовый план":
+            raise error("ACCESS_DENIED", "План не назначен вам")
+        assignment = PlanAssignment(plan_id=plan_id, client_id=user.id, current_index=0, completed=[])
+        db.add(assignment)
     completed = list(assignment.completed or [])
     completed.append({"day_index": data.day_index, "date": date.today().isoformat()})
     assignment.completed = completed

@@ -5,7 +5,7 @@ import { useAuth } from '../context/AuthContext'
 import TrainerPanel from '../components/trainer/TrainerPanel'
 import { localDb } from '../services/localDatabase'
 import { saveWeightLogOffline } from '../services/syncEngine'
-import { formatDate } from '../lib/format'
+import { formatDate, plural } from '../lib/format'
 import Button from '../components/ui/Button'
 import Card from '../components/ui/Card'
 import SectionHeader from '../components/ui/SectionHeader'
@@ -85,7 +85,7 @@ export default function ProfileScreen({ onOpenProgram, onNavigate, onLogout }) {
 
       <div className="profile-stats animate-in animate-in--1">
         <div><b>{completed}</b><small>Тренировок выполнено</small></div>
-        <div><b>{weights.length}</b><small>Взвешиваний</small></div>
+        <div><b>{weights.length}</b><small>{plural(weights.length, 'взвешивание', 'взвешивания', 'взвешиваний')}</small></div>
         <div><b className={progressGood ? 'profile-stats__green' : 'profile-stats__red'}>{progressLabel}</b><small>Прогресс</small></div>
       </div>
 
@@ -97,14 +97,14 @@ export default function ProfileScreen({ onOpenProgram, onNavigate, onLogout }) {
             <p>{isTrainer ? 'Тренер · полный доступ ко всем разделам' : subscription?.status === 'active' ? `Активна до ${formatDate(subscription.ends_at)}` : 'Доступ истёк — обратитесь к тренеру'}</p>
           </div>
           <span className={`subscription-card__badge ${subscription?.status === 'active' || isTrainer ? 'subscription-card__badge--on' : ''}`}>
-            {isTrainer ? 'TRAINER' : subscription?.status === 'active' ? 'ACTIVE' : 'EXPIRED'}
+            {isTrainer ? 'ТРЕНЕР' : subscription?.status === 'active' ? 'АКТИВНА' : 'ИСТЕКЛА'}
           </span>
         </div>
         {!isTrainer && subscription && (
           <>
             <div className="subscription-card__numbers">
-              <div><b>{subscription.days_left ?? 0}</b><small>дней осталось</small></div>
-              <div><b>{subscription.months}</b><small>{subscription.months === 1 ? 'месяц' : 'месяцев'}</small></div>
+              <div><b>{subscription.days_left ?? 0}</b><small>{plural(subscription.days_left ?? 0, 'день остался', 'дня осталось', 'дней осталось')}</small></div>
+              <div><b>{subscription.months}</b><small>{plural(subscription.months, 'месяц', 'месяца', 'месяцев')}</small></div>
             </div>
             <div className="subscription-card__bar"><span style={{ width: `${Math.max(4, Math.min(100, subscription.status === 'active' ? ((subscription.months * 30 - subscription.days_left) / (subscription.months * 30)) * 100 : 100))}%` }} /></div>
           </>

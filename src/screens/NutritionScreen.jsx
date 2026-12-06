@@ -11,6 +11,8 @@ import SectionHeader from '../components/ui/SectionHeader'
 import SegmentedTabs from '../components/ui/SegmentedTabs'
 import GoalSheet from '../components/nutrition/GoalSheet'
 
+const decimal = (value) => Number(value ?? 0).toFixed(3).replace('.', ',')
+
 const TABS = [
   { id: 'kbju', name: 'КБЖУ' },
   { id: 'foods', name: 'Продукты' },
@@ -148,13 +150,13 @@ export default function NutritionScreen() {
                   <span><Activity size={17} /></span>
                   <div>
                     <h3>Ваша активность</h3>
-                    <p>КФА {result?.activity?.kfa?.toFixed(3)} · {result?.activity?.category}</p>
+                    <p>КФА {decimal(result?.activity?.kfa)} · {result?.activity?.category}</p>
                   </div>
                 </div>
                 <p className="activity-card__hint">{result?.activity?.explanation}</p>
                 <div className="activity-card__bars">
-                  <div><span>Шаги</span><i><b style={{ width: `${Math.min(100, (result?.activity?.stepContribution ?? 0) / 0.4 * 100)}%` }} /></i><strong>+{(result?.activity?.stepContribution ?? 0).toFixed(3)}</strong></div>
-                  <div><span>Тренировки</span><i><b style={{ width: `${Math.min(100, (result?.activity?.trainingContribution ?? 0) / 0.4 * 100)}%` }} /></i><strong>+{(result?.activity?.trainingContribution ?? 0).toFixed(3)}</strong></div>
+                  <div><span>Шаги</span><i><b style={{ width: `${Math.min(100, (result?.activity?.stepContribution ?? 0) / 0.4 * 100)}%` }} /></i><strong>+{decimal(result?.activity?.stepContribution)}</strong></div>
+                  <div><span>Тренировки</span><i><b style={{ width: `${Math.min(100, (result?.activity?.trainingContribution ?? 0) / 0.4 * 100)}%` }} /></i><strong>+{decimal(result?.activity?.trainingContribution)}</strong></div>
                 </div>
               </Card>
 

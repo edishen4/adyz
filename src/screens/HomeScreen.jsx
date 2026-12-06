@@ -55,7 +55,7 @@ export default function HomeScreen({ onNavigate, onOpenProgram }) {
             <button type="button" className="icon-btn icon-btn--plain" onClick={closeGuide} aria-label="Скрыть подсказку"><X size={16} /></button>
           </div>
           <div className="guide-card__steps">
-            <button type="button" onClick={() => onNavigate('workouts')}><b>1</b><span>Откройте тренировку, которую назначил тренер</span><ArrowRight size={15} /></button>
+            <button type="button" onClick={() => onNavigate('plans')}><b>1</b><span>Откройте «Планы» и выберите программу</span><ArrowRight size={15} /></button>
             <button type="button" onClick={() => onNavigate('nutrition')}><b>2</b><span>Уточните шаги и тренировки — там посчитается КБЖУ</span><ArrowRight size={15} /></button>
             <button type="button" onClick={() => onNavigate('profile')}><b>3</b><span>Раз в неделю записывайте вес, чтобы видеть прогресс</span><ArrowRight size={15} /></button>
           </div>

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { ArrowRight, Check, Clock, History } from 'lucide-react'
 import { api } from '../../services/apiClient'
-import { formatDate } from '../../lib/format'
+import { formatDate, plural } from '../../lib/format'
 import Button from '../ui/Button'
 import Card from '../ui/Card'
 import SectionHeader from '../ui/SectionHeader'
@@ -36,7 +36,7 @@ export default function ClientWorkouts({ onNavigate }) {
         <div>
           <span className="workout-intro__label">ТРЕНИРОВКИ</span>
           <h2>Ваши тренировки</h2>
-          <p>Программы назначает тренер. Здесь только ваши тренировки и история.</p>
+          <p>Базовые планы доступны сразу, программы тренера — после назначения.</p>
         </div>
       </div>
 
@@ -49,13 +49,13 @@ export default function ClientWorkouts({ onNavigate }) {
           <p>{current.title} · день {(current.current_index || 0) + 1} из {current.days?.length || 0}</p>
           <div className="client-next__exercises">
             {(day.exercises || []).slice(0, 4).map((exercise, index) => (
-              <div key={index}><span>{exercise.name}</span><b>{exercise.sets?.length ?? 0} подходов</b></div>
+              <div key={index}><span>{exercise.name}</span><b>{plural(exercise.sets?.length ?? 0, 'подход', 'подхода', 'подходов')}</b></div>
             ))}
           </div>
           <Button className="full-width" onClick={() => onNavigate('plans')}>Открыть тренировку <ArrowRight size={17} /></Button>
         </Card>
       ) : (
-        <Card className="muted-card">Назначенных тренировок пока нет.</Card>
+        <Card className="muted-card">Тренировок пока нет — откройте раздел «Планы» и выберите базовую программу.</Card>
       )}
 
       <section className="animate-in animate-in--1">

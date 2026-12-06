@@ -84,7 +84,7 @@ export const api = {
   workoutLogs: () => request('/workout-logs'),
   saveWorkoutLog: (payload) => request('/workout-logs', { method: 'POST', body: payload }),
   preferences: () => request('/me/preferences'),
-  permissions: () => request('/me/permissions'),
+  myPermissions: () => request('/me/permissions'),
   savePreferences: (payload) => request('/me/preferences', { method: 'PUT', body: payload }),
   saveAvatar: (image) => request('/me/avatar', { method: 'PATCH', body: { image } }),
   history: () => request('/me/history'),
@@ -96,7 +96,7 @@ export const api = {
   completeDay: (id, dayIndex) => request(`/plans/${id}/complete-day`, { method: 'POST', body: { day_index: dayIndex } }),
   importedPlans: () => request('/trainer/imported-plans'),
   importPlan: (payload) => request('/trainer/imported-plans', { method: 'POST', body: payload }),
-  permissions: (clientId) => request(`/trainer/clients/${clientId}/permissions`),
+  clientPermissions: (clientId) => request(`/trainer/clients/${clientId}/permissions`),
   setPermission: (clientId, section, enabled) =>
     request(`/trainer/clients/${clientId}/permissions/${section}`, { method: 'PUT', body: { section, enabled } }),
   assignPlan: (clientId, planId, enabled) =>

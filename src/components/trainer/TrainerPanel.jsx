@@ -30,7 +30,7 @@ export default function TrainerPanel({ onNavigate }) {
       await Promise.all(list.map(async ({ user }) => {
         const [items, perms] = await Promise.all([
           api.clientAssignments(user.id).catch(() => []),
-          api.permissions(user.id).catch(() => ({})),
+          api.clientPermissions(user.id).catch(() => ({})),
         ])
         assignmentMap[user.id] = items
         permissionMap[user.id] = perms

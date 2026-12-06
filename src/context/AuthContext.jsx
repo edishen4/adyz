@@ -39,7 +39,7 @@ export function AuthProvider({ children }) {
   const loadUserData = useCallback(async () => {
     try {
       const [prefs, items, perms] = await Promise.all([
-        api.preferences(), api.history(), api.permissions(),
+        api.preferences(), api.history(), api.myPermissions(),
       ])
       setPreferences(prefs)
       setHistory(items)

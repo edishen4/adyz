@@ -4,8 +4,14 @@ from sqlalchemy.orm import Session
 
 from ..builder_catalog import EXERCISES, MUSCLES
 from ..database import get_db
-from ..deps import error, require_active_subscription, require_roles, require_section
-from ..models import Program, ProgramDay, ProgramExercise, Role, Subscription, User, WeightLog, WorkoutLog, utcnow
+from ..deps import (
+    error, get_active_subscription, get_current_user, require_active_subscription,
+    require_roles, require_section,
+)
+from ..models import (
+    ClientPermission, Program, ProgramDay, ProgramExercise, Role, Subscription,
+    User, WeightLog, WorkoutLog, utcnow,
+)
 from ..schemas import EditAccessIn, ExerciseCatalogOut, ProgramIn, ProgramOut, WeightLogIn, WorkoutLogIn
 from ..volume import analyze, validate_program
 
@@ -101,7 +107,13 @@ def preview_analysis(data: ProgramIn, user=Depends(require_section("builder"))):
 
 
 @router.get("/programs", response_model=list[ProgramOut])
-def list_programs(user: User = Depends(require_section("builder")), db: Session = Depends(get_db)):
+def list_programs(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    if user.role != Role.trainer:
+        if not get_active_subscription(db, user.id):
+            raise error("SUBSCRIPTION_EXPIRED", "Доступ истёк")
+        permission = db.get(ClientPermission, (user.id, "builder"))
+        if not permission or not permission.enabled:
+            return []
     query = select(Program)
     if user.role == Role.client:
         query = query.where(Program.client_id == user.id)
